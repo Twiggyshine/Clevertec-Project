@@ -16,7 +16,7 @@ Recipe App - это SPA-приложение на React для просмотр�
 
 - Адаптивная вёрстка для разных размеров экранов.
 
-Технологии: React,TypeScript,Redux Toolkit,RTK Query,React Router, Chakra UI.
+Технологии: React,TypeScript,Redux Toolkit,RTK Query,React Router,Chakra UI.
 
 
 При разработке использовала Redux Toolkit для управления состоянием приложения, а RTK Query - для загрузки и кэширования данных с сервера. Для навигации между страницами настроила React Router. Также реализовала поиск и фильтрацию рецептов, чтобы пользователю было удобнее находить подходящие блюда.
